@@ -8,7 +8,7 @@ set(DatabaseInteractor_VERSION_PATCH 1)
 
 #-----------------------------------------------------------------------------
 # Extension meta-information
-set(EXTENSION_HOMEPAGE "http://slicer.org/slicerWiki/index.php/Documentation/Nightly/Extensions/DatabaseInteractor")
+set(EXTENSION_HOMEPAGE "https://slicer.org/slicerWiki/index.php/Documentation/Nightly/Extensions/DatabaseInteractor")
 set(EXTENSION_CATEGORY "Web System Tools")
 set(EXTENSION_CONTRIBUTORS "Clement Mirabel (University of Michigan), Juan Carlos Prieto (UNC)")
 set(EXTENSION_DESCRIPTION "This extension can interact with online data in a database and local folders.")
