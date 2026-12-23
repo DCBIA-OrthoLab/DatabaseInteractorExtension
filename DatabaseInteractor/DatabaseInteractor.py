@@ -438,12 +438,12 @@ class DatabaseInteractorWidget(slicer.ScriptedLoadableModule.ScriptedLoadableMod
         self.newPatientIdInput.textChanged.connect(self.isPossibleCreatePatient)
 
         # ComboBoxes
-        self.downloadCollectionSelector.connect('currentIndexChanged(const QString&)', self.fillSelectorWithPatients)
-        self.downloadPatientSelector.connect('currentIndexChanged(const QString&)', self.onDownloadPatientChosen)
-        self.uploadPatientSelector.connect('currentIndexChanged(const QString&)', self.onUploadPatientChosen)
-        self.uploadDateSelector.connect('currentIndexChanged(const QString&)', self.onUploadDateChosen)
-        self.managementPatientSelector.connect('currentIndexChanged(const QString&)', self.isPossibleAddDate)
-        self.executableSelector.connect('currentIndexChanged(const QString&)', self.executableSelected)
+        self.downloadCollectionSelector.connect('currentIndexChanged(int)', self.fillSelectorWithPatients)
+        self.downloadPatientSelector.connect('currentIndexChanged(int)', self.onDownloadPatientChosen)
+        self.uploadPatientSelector.connect('currentIndexChanged(int)', self.onUploadPatientChosen)
+        self.uploadDateSelector.connect('currentIndexChanged(int)', self.onUploadDateChosen)
+        self.managementPatientSelector.connect('currentIndexChanged(int)', self.isPossibleAddDate)
+        self.executableSelector.connect('currentIndexChanged(int)', self.executableSelected)
 
         # Calendar
         self.downloadDate.connect('clicked(const QDate&)', self.fillSelectorWithAttachments)
